@@ -1,0 +1,29 @@
+
+{% extends 'base.html' %}
+
+{% block title %}Dashboard{% endblock %}
+
+{% block content %}
+<div class="header">
+    <h1>Dashboard</h1>
+    <p>Overview of your student records</p>
+</div>
+
+<div class="stats">
+    <div class="stat-card">
+        <h3>Total Students</h3>
+        <p>{{ total_students }}</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>Total Courses</h3>
+        <p>{{ total_courses }}</p>
+    </div>
+</div>
+
+<div class="card">
+    <h2>Quick Actions</h2>
+    <a href="{% url 'student_list' %}" class="btn">View Students</a>
+    <a href="{% url 'student_create' %}" class="btn">Add New Student</a>
+</div>
+{% endblock %}
